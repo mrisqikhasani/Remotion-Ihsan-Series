@@ -9,10 +9,19 @@
   },
   "private": true,
   "dependencies": {
+    "@react-three/drei": "^10.7.9",
+    "@react-three/fiber": "^9.8.2",
+    "@remotion/captions": "^4.0.548",
     "@remotion/cli": "4.0.548",
+    "@remotion/google-fonts": "^4.0.548",
+    "@remotion/media": "4.0.548",
+    "@remotion/three": "^4.0.548",
+    "@types/three": "^0.187.0",
+    "gsap": "^3.15.1",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "remotion": "4.0.548"
+    "remotion": "4.0.548",
+    "three": "^0.187.0"
   },
   "devDependencies": {
     "@remotion/eslint-config-flat": "4.0.548",
@@ -25,6 +34,8 @@
   "scripts": {
     "dev": "remotion studio",
     "build": "remotion bundle",
+    "render": "remotion render EP00-Intro out/EP00-Intro.mp4",
+    "render:frames": "remotion render EP00-Intro out/frames --frames=80,207,300,560,900,1110 --image-format=png",
     "upgrade": "remotion upgrade",
     "lint": "eslint src && tsc"
   },
